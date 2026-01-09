@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Rejestracja</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+
+    <style>
+        label.error {
+            color: red;
+            font-size: 14px;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form id="registerForm">
+        <div>
+            <label>Imię</label>
+            <input type="text" name="name">
+        </div>
+
+        <div>
+            <label>Email</label>
+            <input type="email" name="email">
+        </div>
+
+        <div>
+            <label>Nazwa użytkownika</label>
+            <input type="text" name="username">
+        </div>
+
+        <div>
+            <label>Wiek</label>
+            <input type="text" name="age">
+        </div>
+
+        <div>
+            <label>Hasło</label>
+            <input type="password" name="password" id="password">
+        </div>
+
+        <div>
+            <label>Powtórz hasło</label>
+            <input type="password" name="confirmPassword">
+        </div>
+
+        <button type="submit">Zarejestruj</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
